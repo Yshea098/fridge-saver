@@ -622,10 +622,3 @@ createApp({
 </html>
 ```
 
-### 老師檢查作業規格時，你可以這樣介紹你的技術亮點：
-1. **RWD 響應式網頁**：使用 Bootstrap 5 Grid 系統，支援手機、平板與桌機三種螢幕尺寸自適應。
-2. **動態內容 (Vue 3 + JSON)**：後端 PHP 從 MySQL 撈取資料並轉換為標準 JSON 格式（點右上角「檢視 JSON 來源」還能直接看到 `index.php?api=1` 的純 JSON 輸出！），前端透過 **Vue 3** 進行雙向資料綁定與即時食材篩選。
-3. **滾動視差動畫 (GSAP / ScrollTrigger)**：使用 GSAP 製作 Hero 區塊進場動畫、背景光暈隨捲動位移的視差效果（`scrub`），以及食譜卡片隨捲動位置依序浮現。
-4. **加分項目 (Leaflet.js)**：在「設預算買什麼」分頁內建 **Leaflet.js + OpenStreetMap** 互動式地圖，支援瀏覽器 GPS 定位並標記附近全聯與傳統市場位置！
-
-記得把這份最新的 `index.php` 覆蓋存檔後，同步更新到 **InfinityFree 的 `htdocs`** 和 **GitHub** 就可以交作業囉！
